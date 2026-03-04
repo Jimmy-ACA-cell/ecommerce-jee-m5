@@ -46,8 +46,8 @@ ecommerce-jee-m5/
 │   │   │   │   ├── CategoriaDAO.java
 │   │   │   │   └── ProductoDAO.java
 │   │   │   ├── model/
-│   │   │   │   ├── Categoria.java
-│   │   │   │   └── Producto.java
+│   │   │   │   ├── CategoriaDTO.java
+│   │   │   │   └── ProductoDTO.java
 │   │   │   └── servlet/admin/
 │   │   │       ├── AdminProductoServlet.java
 │   │   │       ├── AdminProductoNuevoServlet.java
